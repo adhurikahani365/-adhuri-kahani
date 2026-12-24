@@ -49,4 +49,31 @@ $("save").onclick=async()=>{let day=$("day").value.trim(),poem=$("poem").value.t
 $("cancel").onclick=()=>{reset();status("adminStatus","एडिट रद्द हुआ।");};
 $("logout").onclick=async()=>{await db.auth.signOut();logged=false;reset();$("editor").style.display="none";$("loginArea").style.display="block";$("email").value="";$("password").value="";render();status("loginStatus","लॉगआउट हो गया।");};
 db.auth.getSession().then(async({data})=>{if(data.session){logged=true;$("loginArea").style.display="none";$("editor").style.display="block";$("who").textContent="लॉगिन: "+(data.session.user.email||"Admin");}await load();});
-</script></body></html>
+</script></<div id="visitor-counter" style="
+  text-align:center;
+  padding:20px;
+  margin:20px auto;
+  color:#f5d58a;
+  font-size:18px;
+  background:#171717;
+  border-radius:12px;
+">
+  👁️ कुल विजिटर्स: गिनती हो रही है...
+</div>
+
+<script>
+async function updateVisitorCounter() {
+  const { createClient } = supabase;
+  const client = createClient(
+    "https://klibmdgxcjdeolknpnwu.supabase.co",
+    "sb_publishable_CVwgZQg5opzDTBq3Dbq6fQ_w8diEg4n"
+  );
+
+  const { data, error } = await client.rpc("increment_visitor_count");
+
+  document.getElementById("visitor-counter").innerText =
+    error ? "विजिटर संख्या लोड नहीं हुई" :
+    "👁️ कुल विजिटर्स: " + data;
+}
+updateVisitorCounter();
+</script>body></html>
