@@ -3,69 +3,140 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="अधूरी कहानी — दिल की बातें, शायरी के साथ।">
+<meta name="theme-color" content="#0b0a0f">
+<meta name="description" content="अधूरी कहानी — दिल की बातें, शायरी के साथ। 365 दिनों का एक एहसास।">
 <title>अधूरी कहानी | Sad Shayari</title>
 <style>
-:root{--bg:#0c0c12;--panel:#171720;--panel2:#20202b;--text:#f7f3f4;--muted:#aaa5ae;--red:#e34b62;--line:#33313c}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% -10%,#3b1722 0,transparent 38%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif;line-height:1.65}
-.wrap{width:min(900px,92%);margin:auto}.hero{text-align:center;padding:54px 0 30px}.mark{font-size:42px}.hero h1{font-size:clamp(32px,7vw,52px);margin:4px 0;color:#fff}.hero p{color:#d0c5ca;margin:0}.tag{display:inline-block;margin-top:15px;padding:5px 13px;border:1px solid #75404b;border-radius:30px;color:#ffc1ca;font-size:13px}
-.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;margin:18px 0}.search{flex:1;min-width:180px;background:var(--panel);border:1px solid var(--line);padding:12px 14px;border-radius:12px;color:white;font:inherit}.btn{border:0;border-radius:12px;padding:11px 16px;background:var(--red);color:white;font-weight:700;cursor:pointer;font:inherit}.btn.secondary{background:var(--panel2);border:1px solid var(--line)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:15px}.post{background:linear-gradient(145deg,#1c1b25,#13131a);border:1px solid var(--line);border-radius:17px;padding:20px;box-shadow:0 10px 25px #0003}.day{color:#ff9eae;font-size:13px;font-weight:700;letter-spacing:.3px}.poem{font-size:18px;white-space:pre-line;margin:12px 0 17px}.lesson{color:#c9c0c6;font-size:14px;border-top:1px solid var(--line);padding-top:12px}.meta{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:12px;margin-top:14px}.empty{text-align:center;color:var(--muted);padding:35px}.footer{text-align:center;color:var(--muted);padding:35px 0 50px;font-size:14px}.footer a{color:#ff9eae;text-decoration:none}.modal{display:none;position:fixed;inset:0;background:#000b;z-index:5;padding:18px;overflow:auto}.dialog{max-width:520px;margin:7vh auto;background:#191922;border:1px solid var(--line);border-radius:18px;padding:22px}.dialog h2{margin-top:0}.field{display:block;width:100%;margin:8px 0 14px;padding:12px;border-radius:10px;border:1px solid var(--line);background:#101017;color:white;font:inherit}.hint{color:var(--muted);font-size:13px}.actions{display:flex;gap:9px;flex-wrap:wrap}.topline{display:flex;justify-content:space-between;align-items:center;gap:10px}
+:root{--bg:#0b0a0f;--panel:#15131b;--panel2:#1d1923;--text:#f8f3f1;--muted:#aaa0a8;--gold:#d8b779;--rose:#d98291;--line:#342b35;--soft:#f1d8dc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% -12%,#4a2632 0,transparent 42%),radial-gradient(circle at 0 55%,#211525 0,transparent 28%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Noto Sans Devanagari",sans-serif;line-height:1.7}
+button,input,textarea{font:inherit}
+.wrap{width:min(980px,92%);margin:auto}
+.hero{text-align:center;padding:48px 0 27px}
+.mark{font-size:42px;filter:drop-shadow(0 0 16px #d9829166)}
+.eyebrow{color:var(--gold);font-size:11px;letter-spacing:3px;text-transform:uppercase}
+.hero h1{font-size:clamp(35px,8vw,58px);line-height:1.2;margin:8px 0;color:#fff;letter-spacing:.4px}
+.hero p{color:#d2c5cb;margin:8px auto 0;max-width:560px;font-size:15px}
+.tag{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:6px 15px;border:1px solid #80634b;border-radius:30px;color:#f0d5a2;font-size:12px;background:#d8b7790c}
+.hero-line{width:76px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:24px auto 0}
+.intro{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin:0 0 24px;color:var(--muted);font-size:12px}
+.intro span{display:flex;align-items:center;gap:6px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:22px 0 17px}
+.search{flex:1;min-width:190px;background:#14121a;border:1px solid var(--line);padding:13px 15px;border-radius:13px;color:white;outline:none}
+.search:focus,.field:focus{border-color:var(--gold);box-shadow:0 0 0 3px #d8b77918}
+.btn{border:1px solid transparent;border-radius:12px;padding:11px 16px;background:linear-gradient(135deg,#d8b779,#b98b52);color:#171016;font-weight:750;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.06)}
+.btn.secondary{background:#1b1720;border-color:var(--line);color:#eee5e8}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:10px;margin:26px 0 14px}
+.section-head h2{font-size:20px;margin:0;color:#f4e9e6}
+.section-head p{margin:0;color:var(--muted);font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,285px),1fr));gap:16px}
+.post{position:relative;overflow:hidden;background:linear-gradient(145deg,#1c1821,#121017 75%);border:1px solid var(--line);border-radius:18px;padding:21px;box-shadow:0 12px 32px #0004;transition:transform .2s,border-color .2s}
+.post:hover{transform:translateY(-3px);border-color:#745747}
+.post:before{content:"“";position:absolute;right:13px;top:-25px;font-family:Georgia,serif;font-size:105px;color:#d8b77912;pointer-events:none}
+.post-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.day{color:#e8c68f;font-size:12px;font-weight:750;letter-spacing:.5px}
+.flower{color:var(--rose)}
+.poem{position:relative;font-size:17px;white-space:pre-line;margin:17px 0 18px;color:#fff5f2;line-height:1.9}
+.lesson{color:#cfc2c8;font-size:13px;border-top:1px solid var(--line);padding-top:12px}
+.lesson b{color:#e8c68f;font-weight:650}
+.meta{display:flex;justify-content:space-between;gap:8px;color:#928791;font-size:11px;margin-top:15px}
+.post-actions{display:flex;gap:8px;margin-top:14px}
+.small-btn{background:#211c26;border:1px solid #403541;color:#e8dce0;border-radius:9px;padding:7px 11px;font-size:12px;cursor:pointer}
+.small-btn:hover{border-color:var(--gold);color:#f4d8a7}
+.empty{text-align:center;color:var(--muted);padding:38px 15px;background:#15131b;border:1px dashed var(--line);border-radius:16px;grid-column:1/-1}
+.footer{text-align:center;color:var(--muted);padding:40px 0 48px;font-size:13px}
+.footer a{color:#e8c68f;text-decoration:none}
+.footer .signature{font-family:Georgia,serif;color:#e8c68f;font-size:18px;margin-bottom:6px}
+.modal{display:none;position:fixed;inset:0;background:#000c;z-index:5;padding:18px;overflow:auto;backdrop-filter:blur(5px)}
+.dialog{max-width:540px;margin:6vh auto;background:#17141d;border:1px solid #4a3b43;border-radius:19px;padding:22px;box-shadow:0 25px 80px #0009}
+.dialog h2{margin:0;color:#f1d8dc;font-size:21px}
+.field{display:block;width:100%;margin:8px 0 14px;padding:12px;border-radius:10px;border:1px solid var(--line);background:#100e15;color:white;outline:none}
+.hint{color:var(--muted);font-size:12px}
+.actions{display:flex;gap:9px;flex-wrap:wrap}
+.topline{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:18px}
+.admin-note{padding:11px 12px;border:1px solid #6b5338;border-radius:11px;background:#d8b7790c;color:#d9c5a5}
+@media(max-width:520px){.hero{padding-top:35px}.toolbar .btn{flex:0 0 auto}.post{padding:18px}.poem{font-size:16px}.section-head{align-items:start;flex-direction:column}}
 </style>
 </head>
 <body>
 <header class="hero wrap">
   <div class="mark">🥀</div>
+  <div class="eyebrow">A journey of 365 feelings</div>
   <h1>अधूरी कहानी</h1>
   <p>कुछ दर्द लिखे जाते हैं, कुछ महसूस किए जाते हैं...</p>
-  <span class="tag">दिल की बातें • शायरी के साथ</span>
+  <span class="tag">✦ दिल की बातें • शायरी के साथ ✦</span>
+  <div class="hero-line"></div>
 </header>
+
 <main class="wrap">
+  <div class="intro">
+    <span>🥀 365 दिनों का सफर</span>
+    <span>✍️ शब्दों में एहसास</span>
+    <span>♡ Suraj Kumar</span>
+  </div>
   <div class="toolbar">
-    <input id="search" class="search" placeholder="अपनी पसंद की शायरी खोजें..." aria-label="शायरी खोजें">
-    <button class="btn secondary" id="adminOpen">Admin</button>
+    <input id="search" class="search" placeholder="शायरी या Day खोजें..." aria-label="शायरी खोजें">
+    <button class="btn secondary" id="adminOpen">Admin Login</button>
+  </div>
+  <div class="section-head">
+    <div><h2>दिल से लिखी बातें</h2><p>हर पोस्ट में एक एहसास, हर दिन एक नई कहानी।</p></div>
+    <p id="postCount">0 पोस्ट</p>
   </div>
   <section id="posts" class="grid" aria-live="polite"></section>
 </main>
+
 <footer class="footer wrap">
-  <div>— Suraj Kumar</div>
+  <div class="signature">— Suraj Kumar</div>
   <div>Instagram: <a href="https://www.instagram.com/suraj_sp.01/" target="_blank" rel="noopener">@suraj_sp.01</a></div>
-  <div style="margin-top:10px">© <span id="year"></span> अधूरी कहानी</div>
+  <div style="margin-top:13px">© <span id="year"></span> अधूरी कहानी • सभी एहसास अपने हैं।</div>
 </footer>
 
-<div class="modal" id="modal">
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Admin Panel">
  <div class="dialog">
-  <div class="topline"><h2>Admin Panel</h2><button class="btn secondary" id="close">बंद करें</button></div>
+  <div class="topline"><h2>🥀 Admin Panel</h2><button class="btn secondary" id="close">बंद करें</button></div>
   <div id="loginArea">
-   <p>अपना एडमिन पासवर्ड सेट करें या लॉगिन करें।</p>
-   <label>पासवर्ड<input class="field" id="password" type="password" autocomplete="current-password" placeholder="पासवर्ड"></label>
-   <div class="actions"><button class="btn" id="login">आगे बढ़ें</button></div>
-   <p class="hint">पहली बार पासवर्ड सेट होगा। इसे याद रखें।</p>
+   <p>पहली बार अपना पासवर्ड सेट करें, फिर उसी पासवर्ड से लॉगिन करें।</p>
+   <label>पासवर्ड<input class="field" id="password" type="password" autocomplete="current-password" placeholder="कम से कम 6 अक्षर"></label>
+   <div class="actions"><button class="btn" id="login">लॉगिन करें</button></div>
+   <p class="hint">पासवर्ड इसी ब्राउज़र में सेव होगा। इसे किसी के साथ साझा न करें।</p>
   </div>
   <div id="editor" style="display:none">
-   <label>पोस्ट का दिन<input class="field" id="day" placeholder="Day 7/365"></label>
+   <label>पोस्ट का दिन<input class="field" id="day" placeholder="Day 5/365"></label>
    <label>शायरी<textarea class="field" id="poem" rows="5" placeholder="अपनी शायरी लिखें..."></textarea></label>
    <label>आज की सीख (वैकल्पिक)<textarea class="field" id="lesson" rows="2" placeholder="आज की सीख..."></textarea></label>
-   <div class="actions"><button class="btn" id="save">पोस्ट प्रकाशित करें</button><button class="btn secondary" id="logout">लॉगआउट</button></div>
-   <p class="hint">ध्यान दें: इस शुरुआती संस्करण में पोस्ट और पासवर्ड केवल इसी ब्राउज़र/डिवाइस में सेव होंगे। सार्वजनिक वेबसाइट पर सभी डिवाइस से पोस्ट मैनेज करने के लिए सुरक्षित ऑनलाइन डेटाबेस और वास्तविक लॉगिन जोड़ना होगा।</p>
+   <div class="actions"><button class="btn" id="save">पोस्ट प्रकाशित करें</button><button class="btn secondary" id="cancelEdit" style="display:none">एडिट रद्द करें</button><button class="btn secondary" id="logout">लॉगआउट</button></div>
+   <p class="hint admin-note">महत्वपूर्ण: अभी पोस्ट और पासवर्ड केवल इसी ब्राउज़र/डिवाइस में सेव होते हैं। GitHub Pages पर यह बदलाव अपने आप सभी visitors को नहीं दिखेगा। सभी लोगों के लिए पोस्ट प्रकाशित करने हेतु आगे ऑनलाइन डेटाबेस/CMS जोड़ना होगा।</p>
+   <div id="managePosts" style="margin-top:15px"></div>
   </div>
  </div>
 </div>
 <script>
 const starter = [
- {day:"Day 1/365",poem:"कभी सोचा नहीं था कि ऐसा भी दिन आएगा,\nजिसे दिल से चाहेंगे वही दूर हो जाएगा।\nहम तो हर पल उसका इंतज़ार करते रहे,\nऔर उसे शायद हमारा ख्याल भी नहीं आएगा। 💔",lesson:"किसी से उम्मीद रखना गलत नहीं, लेकिन अपनी खुशी किसी एक इंसान पर निर्भर मत करना।"},
- {day:"Day 2/365",poem:"कभी-कभी खामोशी भी बहुत कुछ कह जाती है,\nआँखों में छिपी नमी सब बयां कर जाती है।\nजिसे अपना समझकर सब कुछ बता दिया,\nवही एक दिन अनजान बनकर रह जाती है। 💔",lesson:"हर किसी को अपनी जिंदगी में खास जगह मत देना, क्योंकि कुछ लोग उस जगह की कद्र नहीं करते।"},
- {day:"Day 3/365",poem:"कुछ रिश्ते अधूरे रहकर भी यादगार बन जाते हैं,\nकुछ लोग दूर होकर भी दिल के पास रह जाते हैं। 🥀",lesson:"हर कहानी का अंत साथ होना नहीं होता।"},
- {day:"Day 4/365",poem:"कभी-कभी दिल चाहता है सब कुछ कह दें,\nफिर ख्याल आता है, सुनने वाला अब अपना कहाँ। 💔",lesson:"अपनी भावनाओं की कद्र करना भी जरूरी है।"}
+ {day:"Day 1/365",poem:"कभी सोचा नहीं था कि ऐसा भी दिन आएगा,\\nजिसे दिल से चाहेंगे वही दूर हो जाएगा।\\nहम तो हर पल उसका इंतज़ार करते रहे,\\nऔर उसे शायद हमारा ख्याल भी नहीं आएगा। 💔",lesson:"किसी से उम्मीद रखना गलत नहीं, लेकिन अपनी खुशी किसी एक इंसान पर निर्भर मत करना।"},
+ {day:"Day 2/365",poem:"कभी-कभी खामोशी भी बहुत कुछ कह जाती है,\\nआँखों में छिपी नमी सब बयां कर जाती है।\\nजिसे अपना समझकर सब कुछ बता दिया,\\nवही एक दिन अनजान बनकर रह जाती है। 💔",lesson:"हर किसी को अपनी जिंदगी में खास जगह मत देना, क्योंकि कुछ लोग उस जगह की कद्र नहीं करते।"},
+ {day:"Day 3/365",poem:"कुछ रिश्ते अधूरे रहकर भी यादगार बन जाते हैं,\\nकुछ लोग दूर होकर भी दिल के पास रह जाते हैं। 🥀",lesson:"हर कहानी का अंत साथ होना नहीं होता।"},
+ {day:"Day 4/365",poem:"कभी-कभी दिल चाहता है सब कुछ कह दें,\\nफिर ख्याल आता है, सुनने वाला अब अपना कहाँ। 💔",lesson:"अपनी भावनाओं की कद्र करना भी जरूरी है।"}
 ];
 const key="adhuri_kahani_posts_v1", passKey="adhuri_kahani_admin_hash_v1";
 let posts=JSON.parse(localStorage.getItem(key)||"null")||starter;
+let loggedIn=false, editingIndex=null;
 const $=id=>document.getElementById(id);
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function persist(){localStorage.setItem(key,JSON.stringify(posts));}
 function render(){
  const q=$("search").value.trim().toLowerCase();
  const filtered=posts.filter(p=>(p.day+" "+p.poem+" "+(p.lesson||"")).toLowerCase().includes(q));
- $("posts").innerHTML=filtered.length?filtered.map(p=>`<article class="post"><div class="day">🥀 ${escapeHtml(p.day)}</div><div class="poem">${escapeHtml(p.poem)}</div>${p.lesson?`<div class="lesson"><b>आज की सीख:</b><br>${escapeHtml(p.lesson)}</div>`:""}<div class="meta"><span>Suraj Kumar</span><span>अधूरी कहानी</span></div></article>`).join(""):'<div class="empty">अभी इस खोज से जुड़ी कोई शायरी नहीं मिली।</div>';
+ $("postCount").textContent=posts.length+" पोस्ट";
+ $("posts").innerHTML=filtered.length?filtered.map(p=>{const i=posts.indexOf(p);return `<article class="post"><div class="post-top"><div class="day">🥀 ${escapeHtml(p.day)}</div><span class="flower">✦</span></div><div class="poem">${escapeHtml(p.poem)}</div>${p.lesson?`<div class="lesson"><b>आज की सीख:</b><br>${escapeHtml(p.lesson)}</div>`:""}<div class="meta"><span>Suraj Kumar</span><span>अधूरी कहानी</span></div><div class="post-actions"><button class="small-btn" onclick="copyPost(${i})">शायरी कॉपी करें</button>${loggedIn?`<button class="small-btn" onclick="editPost(${i})">एडिट</button><button class="small-btn" onclick="deletePost(${i})">डिलीट</button>`:""}</div></article>`}).join(""):'<div class="empty">🥀 इस खोज से जुड़ी कोई शायरी नहीं मिली।</div>';
+ if(loggedIn) renderManage();
 }
-function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function copyPost(i){const p=posts[i];const t=p.day+" 🥀\\n\\n"+p.poem+(p.lesson?"\\n\\nआज की सीख: "+p.lesson:"")+"\\n\\n— अधूरी कहानी | Suraj Kumar";if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(()=>alert("शायरी कॉपी हो गई।")).catch(()=>alert("कॉपी नहीं हो पाई।"));}else{alert("इस ब्राउज़र में कॉपी सुविधा उपलब्ध नहीं है।");}}
+function renderManage(){$("managePosts").innerHTML='<p class="hint">अपनी पोस्ट मैनेज करें:</p>'+posts.map((p,i)=>`<div style="display:flex;justify-content:space-between;gap:8px;align-items:center;padding:8px 0;border-top:1px solid var(--line)"><span class="hint">${escapeHtml(p.day)}</span><button class="small-btn" onclick="editPost(${i})">एडिट</button></div>`).join("");}
+function editPost(i){editingIndex=i;$("day").value=posts[i].day;$("poem").value=posts[i].poem;$("lesson").value=posts[i].lesson||"";$("save").textContent="बदलाव सेव करें";$("cancelEdit").style.display="inline-block";}
+function resetEditor(){editingIndex=null;$("day").value="";$("poem").value="";$("lesson").value="";$("save").textContent="पोस्ट प्रकाशित करें";$("cancelEdit").style.display="none";}
+function deletePost(i){if(!confirm(posts[i].day+" हटाना चाहते हैं?"))return;posts.splice(i,1);persist();render();}
 $("year").textContent=new Date().getFullYear();render();
 $("search").addEventListener("input",render);
 $("adminOpen").onclick=()=>$("modal").style.display="block";
@@ -77,16 +148,17 @@ $("login").onclick=async()=>{
  const old=localStorage.getItem(passKey),h=await hash(p);
  if(old&&old!==h){alert("पासवर्ड सही नहीं है।");return;}
  if(!old)localStorage.setItem(passKey,h);
- $("loginArea").style.display="none";$("editor").style.display="block";$("password").value="";
+ loggedIn=true;$("loginArea").style.display="none";$("editor").style.display="block";$("password").value="";render();
 };
 $("save").onclick=()=>{
  const day=$("day").value.trim(),poem=$("poem").value.trim(),lesson=$("lesson").value.trim();
  if(!day||!poem){alert("दिन और शायरी लिखना जरूरी है।");return;}
- posts.unshift({day,poem,lesson});localStorage.setItem(key,JSON.stringify(posts));render();
- $("day").value="";$("poem").value="";$("lesson").value="";
- alert("पोस्ट इस डिवाइस के ब्राउज़र में सेव हो गई।");
+ const item={day,poem,lesson};
+ if(editingIndex!==null)posts[editingIndex]=item;else posts.unshift(item);
+ persist();resetEditor();render();alert("पोस्ट इस डिवाइस के ब्राउज़र में सेव हो गई।");
 };
-$("logout").onclick=()=>{$("editor").style.display="none";$("loginArea").style.display="block";$("password").value="";};
+$("cancelEdit").onclick=resetEditor;
+$("logout").onclick=()=>{loggedIn=false;resetEditor();$("editor").style.display="none";$("loginArea").style.display="block";render();};
 </script>
 </body>
 </html>
